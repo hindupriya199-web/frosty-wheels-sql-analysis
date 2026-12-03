@@ -4,7 +4,7 @@
 
 - [Project Overview](#-project-overview)
 - [Project Objectives](#-project-objectives)
-- [Database Structure](#-Database-structure)
+- [Database Structure](#-database-structure)
 - [Business Analysis Areas](#-Business-Analysis-Areas)
 - [Tools Used](#-Tools-used)
 - [Dataset Details](#-Dataset-Details)
