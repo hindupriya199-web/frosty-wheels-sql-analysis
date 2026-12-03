@@ -4,10 +4,10 @@
 
 - [Project Overview](#-project-overview)
 - [Project Objectives](#-project-objectives)
-- [Database Structure](#-database-structure)
-- [Business Analysis Areas](#-business-analysis-areas)
-- [Tools Used](#-tools-used)
-- [Dataset Details](#-dataset-details)
+- [Database Structure](#-Database-structure)
+- [Business Analysis Areas](#-Business-Analysis-Areas)
+- [Tools Used](#-Tools-used)
+- [Dataset Details](#-Dataset-Details)
 - [Key Learning Outcomes](#-key-learning-outcomes)
 - [Author](#-author)
 
