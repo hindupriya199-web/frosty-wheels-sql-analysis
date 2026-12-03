@@ -1,5 +1,16 @@
 # FROSTY WHEELS SQL ANALYSIS PROJECT
 
+## 📑 Table of Contents
+
+- [Project Overview](#-project-overview)
+- [Project Objectives](#-project-objectives)
+- [Database Structure](#-database-structure)
+- [Business Analysis Areas](#-business-analysis-areas)
+- [Tools Used](#-tools-used)
+- [Dataset Details](#-dataset-details)
+- [Key Learning Outcomes](#-key-learning-outcomes)
+- [Author](#-author)
+
 ## 📌 Project Overview
 
 The **Frosty Wheels SQL Analysis Project** focuses on analyzing business data using MySQL to understand sales performance, customer demand, product profitability, inventory levels, delivery operations, and payment status.
