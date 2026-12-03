@@ -4,9 +4,9 @@
 
 - [Project Overview](#-project-overview)
 - [Project Objectives](#-project-objectives)
-- [Database Structure](https://github.com/hindupriya199-web/frosty-wheels-sql-analysis/blob/main/README.md#-database-structure)
+- [Database Structure](https://github.com/hindupriya199-web/frosty-wheels-sql-analysis/blob/main/README.md#database-structure)
 - [Business Analysis Areas](#-Business-Analysis-Areas)
-- [Tools Used](#-Tools-used)
+- [Tools Used](https://github.com/hindupriya199-web/frosty-wheels-sql-analysis/blob/main/README.md#%EF%B8%8F-tools-used)
 - [Dataset Details](#-Dataset-Details)
 - [Key Learning Outcomes](#-key-learning-outcomes)
 - [Author](#-author)
