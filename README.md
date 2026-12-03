@@ -6,7 +6,10 @@
 - [Project Objectives](#-project-objectives)
 - [Database Structure](https://github.com/hindupriya199-web/frosty-wheels-sql-analysis/blob/main/README.md#database-structure)
 - [Business Analysis Areas](#-Business-Analysis-Areas)
+- [Key Analysis Areas](#-key-analysis-areas)
 - [Tools Used](https://github.com/hindupriya199-web/frosty-wheels-sql-analysis/blob/main/README.md#%EF%B8%8F-tools-used)
+- [SQL Script](#-sql-script)
+- [How to Run This Project](#-how-to-run-this-project)
 - [Dataset Details](#-Dataset-Details)
 - [Key Learning Outcomes](#-key-learning-outcomes)
 - [Author](#-author)
@@ -59,11 +62,35 @@ Analyze delivery performance and delivery statuses.
 ### 6. Payment Status
 Track payment transactions and payment statuses.
 
+## 🔍 Key Analysis Areas
+
+- **Sales Analysis:** Revenue trends and overall sales performance.
+- **Customer Analysis:** Customer purchasing patterns and customer revenue.
+- **Product Analysis:** Product-wise sales and revenue performance.
+- **Inventory Analysis:** Stock availability and warehouse inventory.
+- **Delivery Analysis:** Delivery status and operational performance.
+- **Payment Analysis:** Payment status and transaction analysis.
+
 ## 🛠️ Tools Used
 
 - MySQL
 - MySQL Workbench
 - SQL
+
+## 📂 SQL Script
+
+Explore the complete SQL script used for database creation and business analysis.
+
+[View SQL Queries](./frosty_wheels_sql_analysis.sql)
+
+## 🚀 How to Run This Project
+
+1. Install MySQL Server and MySQL Workbench.
+2. Open MySQL Workbench.
+3. Connect to your MySQL server.
+4. Download the SQL script from this repository.
+5. Open the SQL file in MySQL Workbench.
+6. Execute the SQL queries to explore the database and perform the analysis.
 
 ## 📁 Dataset Details
 
