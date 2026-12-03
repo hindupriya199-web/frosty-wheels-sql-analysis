@@ -26,7 +26,7 @@ This project demonstrates the use of SQL to organize, retrieve, analyze, and gen
 - Analyze delivery operations and delivery status.
 - Track payment status and transactions.
 
-## 🗄️ Database Structure
+ ## Database Structure
 
 The project consists of the following tables:
 
